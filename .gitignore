@@ -1,0 +1,14 @@
+# Node
+node_modules/
+dist/
+
+# Java
+target/
+*.class
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
